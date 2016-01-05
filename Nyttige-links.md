@@ -1,3 +1,3 @@
-# Texture
+# Textures
 
 http://squaretexture.com/
